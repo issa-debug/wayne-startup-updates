@@ -22,6 +22,6 @@ jobs:
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
           hash=$(sha256sum Wayne-Update.exe)
           test "$hash" = "$(cat Wayne-Update.exe.sha256)"
-          gh release create "$tag" Wayne-Update.exe Wayne-Update.exe.sha256 --target "$GITHUB_SHA" --title "Wayne Startup USB $tag" --notes "For existing Windows installations. Close Wayne Startup USB and run Wayne-Update.exe once. From v1.2.0 onward updates are offered automatically on startup. Choose No to postpone or use Check updates later. No account required. Your USB packages and site settings stay in place. New PCs require the private full installer.
+          gh release create "$tag" Wayne-Update.exe Wayne-Update.exe.sha256 --target "$GITHUB_SHA" --title "Wayne Startup USB $tag" --notes "For existing Windows installations. Close Wayne Startup USB and run Wayne-Update.exe once. From v1.2.0 onward updates are offered automatically on startup. Setup adds a desktop shortcut for the current user. No account required. Your USB packages and site settings stay in place. New PCs require the private full installer.
 
           SHA-256 $hash"
